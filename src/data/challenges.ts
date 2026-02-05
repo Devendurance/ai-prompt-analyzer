@@ -1,0 +1,58 @@
+import { Challenge } from '../types';
+
+export const challenges: Challenge[] = [
+  {
+    id: 'clarity-1',
+    title: 'Crystal Clear Intent',
+    description: 'Write a prompt that clearly states what you want without any ambiguity.',
+    targetSkill: 'clarity',
+    difficulty: 'Novice',
+    examplePrompt: 'Write something about marketing',
+    targetScore: 75,
+  },
+  {
+    id: 'specificity-1',
+    title: 'Detail Master',
+    description: 'Create a prompt with specific requirements including format, length, and style.',
+    targetSkill: 'specificity',
+    difficulty: 'Apprentice',
+    examplePrompt: 'Create a marketing plan',
+    targetScore: 80,
+  },
+  {
+    id: 'structure-1',
+    title: 'Well-Organized Request',
+    description: 'Structure your prompt with clear sections and proper formatting.',
+    targetSkill: 'structure',
+    difficulty: 'Practitioner',
+    examplePrompt: 'I need help with my website design it should look good',
+    targetScore: 85,
+  },
+  {
+    id: 'context-1',
+    title: 'Context Provider',
+    description: 'Include relevant background information, audience, and purpose in your prompt.',
+    targetSkill: 'context',
+    difficulty: 'Expert',
+    examplePrompt: 'Write a blog post about AI',
+    targetScore: 85,
+  },
+  {
+    id: 'actionability-1',
+    title: 'Action-Oriented',
+    description: 'Create a prompt with clear deliverables and success criteria.',
+    targetSkill: 'actionability',
+    difficulty: 'Expert',
+    examplePrompt: 'Help me with my presentation',
+    targetScore: 90,
+  },
+  {
+    id: 'master-1',
+    title: 'The Perfect Prompt',
+    description: 'Combine all skills to create a masterful prompt that scores 90+.',
+    targetSkill: 'clarity',
+    difficulty: 'Master',
+    examplePrompt: 'Make something cool',
+    targetScore: 90,
+  },
+];
